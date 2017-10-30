@@ -1,5 +1,3 @@
-# Using CAS with Hyrax
-
 This page should help you get started with using the CAS docker container defined in this project.
 
 This configuration uses the `omniauth-cas` gem and active-record session storage.
