@@ -1,3 +1,3 @@
 # Hyrax with Docker
 
-Configuring CAS in Hyrax (Coming Soon)
+[Using Cas with Hyrax](Using-CAS-with-Hyrax)
